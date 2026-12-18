@@ -38,22 +38,45 @@ export type Certification = {
 };
 
 export const profile = {
-  name: "Saim Bahaeddine",
-  headline:
-    "Data, gouvernance et produits digitaux à l’intersection entre technologie, stratégie et impact business.",
-  currentStatus:
-    "Étudiant en MSc Informatique & Management à l’EPITA, ouvert à l’alternance en data, BI, gouvernance et projets digitaux.",
-  positioning:
-    "Je conçois et pilote des produits data et digitaux qui concilient exigence technique, qualité de la donnée, expérience utilisateur et performance opérationnelle."
+  name: "Bahaeddine Saim",
+  headline: "PMO – Qualité Fournisseur chez Framatome",
+  positioning: "À Lyon, je développe des tableaux de bord Power BI pour suivre l’avancement des projets. Je prépare les reportings et participe à la coordination des équipes."
 };
+
+export const recentProjects = [
+  {
+    title: "FinComplaint AI",
+    repo: "FINCOMPLAINT-AI",
+    summary: "Avec Hazem Ouni, j’ai développé un outil qui classe les réclamations financières du CFPB, retrouve des cas similaires et cite les sources utilisées dans ses réponses.",
+    tools: ["NLP", "TF-IDF", "DistilBERT"]
+  },
+  {
+    title: "FraudAI",
+    repo: "FraudDetect",
+    summary: "Ce prototype compare trois modèles sur des transactions bancaires pour simuler le tri de dossiers d’aides publiques. L’agent garde la décision finale après examen des alertes.",
+    tools: ["Python", "Streamlit", "Gouvernance IA"]
+  },
+  {
+    title: "ClearVision AI",
+    repo: "CLEARVISION",
+    summary: "Un tableau de bord rassemble l’inventaire du matériel détecté sur photo, le niveau de bruit et les prévisions de confort thermique d’une salle de classe.",
+    tools: ["Vision par ordinateur", "Streamlit", "Open-Meteo"]
+  },
+  {
+    title: "Maroc · Coupe du monde 2026",
+    repo: "WorldCup26",
+    summary: "L’application compare les joueurs marocains et propose des compositions selon plusieurs schémas tactiques. Chaque statistique conserve sa source et les profils trop incomplets restent sans note.",
+    tools: ["Python", "SQLite", "Qualité des données"]
+  }
+];
 
 export const skillCategories: SkillCategory[] = [
   {
     name: "Data \u0026 Analytics",
     skills: [
-      "Python (exploration \u0026 notebooks)",
-      "KPI design",
-      "Data quality checks",
+      "Python",
+      "SQL", "Définition des indicateurs de suivi",
+      "Contrôle de la qualité des données",
       "Data visualisation (Power BI, Looker Studio)",
       "Hadoop (bases)",
       "Storytelling data"
@@ -82,9 +105,9 @@ export const skillCategories: SkillCategory[] = [
     ]
   },
   {
-    name: "Soft skills",
+    name: "Pilotage de projets",
     skills: [
-      "Analyse \u0026 structuration",
+      "Suivi de projets", "Reporting", "Coordination",
       "Rigueur \u0026 fiabilité",
       "Autonomie \u0026 adaptabilité",
       "Esprit critique",
@@ -210,6 +233,13 @@ export const projects: Project[] = [
 ];
 
 export const experiences: Experience[] = [
+  {
+    company: "Framatome",
+    role: "PMO – Qualité Fournisseur · Alternance",
+    location: "Lyon, France · Sur site",
+    period: "Novembre 2026 – aujourd’hui",
+    focus: "Développement de cockpits et de tableaux de bord Power BI, suivi de l’avancement des projets, préparation des reportings et coordination des équipes."
+  },
   {
     company: "Royal Air Maroc",
     role: "Stagiaire ingénieur – Application contrats juridiques",
